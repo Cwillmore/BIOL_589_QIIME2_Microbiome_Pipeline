@@ -1,0 +1,17 @@
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore SLURM log files
+*.o[0-9]*
+*.e[0-9]*
+
+# Ignore large raw data, databases, and QIIME 2 artifacts
+Test_Raw_Data/
+Test_V3V4/
+Test_ITS1/
+databases/
+V3V4_qiime2/
+ITS1_qiime2/
+*.fastq.gz
+*.qza
+*.qzv

@@ -1,0 +1,6 @@
+sample-id	forward-absolute-filepath	reverse-absolute-filepath
+1	/home/cody.willmore/BIOL589/Final_Project/Test_V3V4/1-V3V4_S2_R1_001.fastq.gz	/home/cody.willmore/BIOL589/Final_Project/Test_V3V4/1-V3V4_S2_R2_001.fastq.gz
+2	/home/cody.willmore/BIOL589/Final_Project/Test_V3V4/2-V3V4_S24_R1_001.fastq.gz	/home/cody.willmore/BIOL589/Final_Project/Test_V3V4/2-V3V4_S24_R2_001.fastq.gz
+3	/home/cody.willmore/BIOL589/Final_Project/Test_V3V4/3-V3V4_S46_R1_001.fastq.gz	/home/cody.willmore/BIOL589/Final_Project/Test_V3V4/3-V3V4_S46_R2_001.fastq.gz
+4	/home/cody.willmore/BIOL589/Final_Project/Test_V3V4/4-V3V4_S68_R1_001.fastq.gz	/home/cody.willmore/BIOL589/Final_Project/Test_V3V4/4-V3V4_S68_R2_001.fastq.gz
+5	/home/cody.willmore/BIOL589/Final_Project/Test_V3V4/5-V3V4_S106_R1_001.fastq.gz	/home/cody.willmore/BIOL589/Final_Project/Test_V3V4/5-V3V4_S106_R2_001.fastq.gz
