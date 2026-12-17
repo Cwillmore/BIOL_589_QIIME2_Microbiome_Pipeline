@@ -13,7 +13,7 @@
 #SBATCH --error=%x.e%j
 
 # User-specified variables
-SAMPLE_PATH=V3V4_sample_paths.tsv  
+SAMPLE_PATH=sample_paths/V3V4_sample_paths.tsv  
 OUTDIR=V3V4_qiime2
 CLASSIFIER=databases/silva-138.2-v3v4-classifier.qza
 FWD_PRIMER=CCTACGGGNGGCWGCAG  

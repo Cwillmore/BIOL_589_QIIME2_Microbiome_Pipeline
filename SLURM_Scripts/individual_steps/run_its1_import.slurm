@@ -13,7 +13,7 @@
 #SBATCH --error=%x.e%j                  # error output file formatted: [jobname].e[jobid]
 
 # User specified variables
-ITS1_sample_paths=ITS1_sample_paths.tsv
+ITS1_sample_paths=sample_paths/ITS1_sample_paths.tsv
 OUTDIR=ITS1_qiime2
 
 # load the qiime2 module
