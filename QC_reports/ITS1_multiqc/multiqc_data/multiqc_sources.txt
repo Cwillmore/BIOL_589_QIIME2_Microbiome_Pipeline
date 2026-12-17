@@ -1,0 +1,11 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	3-ITS1_S45_R2_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/ITS1_fastqc/3-ITS1_S45_R2_001_fastqc.zip
+FastQC	all_sections	2-ITS1_S23_R2_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/ITS1_fastqc/2-ITS1_S23_R2_001_fastqc.zip
+FastQC	all_sections	4-ITS1_S67_R2_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/ITS1_fastqc/4-ITS1_S67_R2_001_fastqc.zip
+FastQC	all_sections	5-ITS1_S105_R1_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/ITS1_fastqc/5-ITS1_S105_R1_001_fastqc.zip
+FastQC	all_sections	5-ITS1_S105_R2_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/ITS1_fastqc/5-ITS1_S105_R2_001_fastqc.zip
+FastQC	all_sections	1-ITS1_S1_R1_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/ITS1_fastqc/1-ITS1_S1_R1_001_fastqc.zip
+FastQC	all_sections	1-ITS1_S1_R2_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/ITS1_fastqc/1-ITS1_S1_R2_001_fastqc.zip
+FastQC	all_sections	2-ITS1_S23_R1_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/ITS1_fastqc/2-ITS1_S23_R1_001_fastqc.zip
+FastQC	all_sections	3-ITS1_S45_R1_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/ITS1_fastqc/3-ITS1_S45_R1_001_fastqc.zip
+FastQC	all_sections	4-ITS1_S67_R1_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/ITS1_fastqc/4-ITS1_S67_R1_001_fastqc.zip

@@ -19,7 +19,7 @@ THREADS=8
 # load the qiime2 module
 module load qiime2
 
-# 1. Run DADA2 paired-end denoising directly on primer-trimmed ITS1 reads
+# Run DADA2 paired-end denoising directly on primer-trimmed ITS1 reads
 qiime dada2 denoise-paired \
   --i-demultiplexed-seqs $OUTDIR/ITS1_trimmed.qza \
   --p-trunc-len-f 0 \
@@ -32,7 +32,7 @@ qiime dada2 denoise-paired \
   --o-denoising-stats $OUTDIR/ITS1_denoising_stats.qza \
   --o-base-transition-stats $OUTDIR/ITS1_base_transition-stats.qza
 
-# 2. Export plain-text DADA2 denoising stats table
+# Export plain-text DADA2 denoising stats table
 qiime tools export \
   --input-path $OUTDIR/ITS1_denoising_stats.qza \
   --output-path $OUTDIR/dada2_stats_export

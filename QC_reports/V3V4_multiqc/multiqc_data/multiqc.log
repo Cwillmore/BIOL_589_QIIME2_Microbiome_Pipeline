@@ -1,0 +1,3 @@
+[2026-12-14 13:17:29,523] multiqc.core.version_check                         [WARNING]  MultiQC Version v1.35 now available!
+[2026-12-14 13:17:29,524] multiqc.core.file_search                           [INFO   ]  Search path: /home/cody.willmore/BIOL589/Final_Project/QC_reports/V3V4_fastqc
+[2026-12-14 13:17:29,880] multiqc.modules.fastqc.fastqc                      [INFO   ]  Found 10 reports

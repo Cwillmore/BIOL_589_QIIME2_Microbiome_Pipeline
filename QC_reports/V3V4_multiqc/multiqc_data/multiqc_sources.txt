@@ -1,0 +1,11 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	1-V3V4_S2_R1_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/V3V4_fastqc/1-V3V4_S2_R1_001_fastqc.zip
+FastQC	all_sections	2-V3V4_S24_R2_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/V3V4_fastqc/2-V3V4_S24_R2_001_fastqc.zip
+FastQC	all_sections	4-V3V4_S68_R1_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/V3V4_fastqc/4-V3V4_S68_R1_001_fastqc.zip
+FastQC	all_sections	3-V3V4_S46_R1_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/V3V4_fastqc/3-V3V4_S46_R1_001_fastqc.zip
+FastQC	all_sections	1-V3V4_S2_R2_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/V3V4_fastqc/1-V3V4_S2_R2_001_fastqc.zip
+FastQC	all_sections	3-V3V4_S46_R2_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/V3V4_fastqc/3-V3V4_S46_R2_001_fastqc.zip
+FastQC	all_sections	4-V3V4_S68_R2_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/V3V4_fastqc/4-V3V4_S68_R2_001_fastqc.zip
+FastQC	all_sections	2-V3V4_S24_R1_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/V3V4_fastqc/2-V3V4_S24_R1_001_fastqc.zip
+FastQC	all_sections	5-V3V4_S106_R2_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/V3V4_fastqc/5-V3V4_S106_R2_001_fastqc.zip
+FastQC	all_sections	5-V3V4_S106_R1_001	/home/cody.willmore/BIOL589/Final_Project/QC_reports/V3V4_fastqc/5-V3V4_S106_R1_001_fastqc.zip

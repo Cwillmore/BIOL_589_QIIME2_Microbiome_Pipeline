@@ -1,0 +1,11 @@
+.	Basic Statistics	Per Base Sequence Quality	Per Tile Sequence Quality	Per Sequence Quality Scores	Per Base Sequence Content	Per Sequence GC Content	Per Base N Content	Sequence Length Distribution	Sequence Duplication Levels	Overrepresented Sequences	Adapter Content
+1-V3V4_S2_R1_001	1	1	0.5	1	0.25	0.25	1	1	0.25	0.25	0.25
+1-V3V4_S2_R2_001	1	1	0.25	1	0.25	0.25	1	1	0.25	0.25	0.5
+2-V3V4_S24_R1_001	1	1	0.5	1	0.25	0.25	1	1	0.25	0.25	0.25
+2-V3V4_S24_R2_001	1	1	0.25	1	0.25	0.25	1	1	0.25	0.25	0.5
+3-V3V4_S46_R1_001	1	1	0.5	1	0.25	0.25	1	1	0.25	0.25	0.25
+3-V3V4_S46_R2_001	1	1	0.25	1	0.25	0.25	1	1	0.25	0.25	0.25
+4-V3V4_S68_R1_001	1	1	0.5	1	0.25	0.25	1	1	0.25	0.25	0.25
+4-V3V4_S68_R2_001	1	1	0.25	1	0.25	0.25	1	1	0.25	0.25	0.5
+5-V3V4_S106_R1_001	1	1	0.5	1	0.25	0.25	1	1	0.25	0.25	0.25
+5-V3V4_S106_R2_001	1	1	0.25	1	0.25	0.25	1	1	0.25	0.25	0.25

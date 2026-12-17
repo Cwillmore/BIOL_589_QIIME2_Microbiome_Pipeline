@@ -21,7 +21,7 @@ THREADS=8
 # load the qiime2 module
 module load qiime2
 
-# 1. Run DADA2 paired-end denoising
+# Run DADA2 paired-end denoising
 qiime dada2 denoise-paired \
   --i-demultiplexed-seqs $OUTDIR/V3V4_trimmed.qza \
   --p-trunc-len-f $TRUNC_F \
@@ -34,7 +34,7 @@ qiime dada2 denoise-paired \
   --o-denoising-stats $OUTDIR/V3V4_denoising_stats.qza \
   --o-base-transition-stats $OUTDIR/V3V4_base_transition_stats.qza
 
-# 2. Export plain-text DADA2 denoising stats table
+# Export plain-text DADA2 denoising stats table
 qiime tools export \
   --input-path $OUTDIR/V3V4_denoising_stats.qza \
   --output-path $OUTDIR/dada2_stats_export

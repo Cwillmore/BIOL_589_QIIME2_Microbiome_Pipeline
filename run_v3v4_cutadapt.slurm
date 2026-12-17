@@ -21,7 +21,7 @@ THREADS=8
 # load the qiime2 module
 module load qiime2
 
-# 1. Trim V3V4 primers and discard reads without primers
+# Trim V3V4 primers and discard reads without primers
 qiime cutadapt trim-paired \
   --i-demultiplexed-sequences $OUTDIR/V3V4_raw.qza \
   --p-front-f $FWD_PRIMER \
@@ -30,12 +30,12 @@ qiime cutadapt trim-paired \
   --p-cores $THREADS \
   --o-trimmed-sequences $OUTDIR/V3V4_trimmed.qza
 
-# 2. Summarize post-trim read counts and quality scores
+# Summarize post-trim read counts and quality scores
 qiime demux summarize \
   --i-data $OUTDIR/V3V4_trimmed.qza \
   --o-visualization $OUTDIR/V3V4_trimmed.qzv
 
-# 3. Export plain-text post-trim read counts table
+# Export plain-text post-trim read counts table
 qiime tools export \
   --input-path $OUTDIR/V3V4_trimmed.qzv \
   --output-path $OUTDIR/trimmed_summary_export
